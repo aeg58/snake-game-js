@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Snake</h1>
+      <section class="hud">
+        <p>Score: <span id="score">0</span></p>
+        <p id="status">Running</p>
+      </section>
+
+      <section
+        id="board"
+        class="board"
+        aria-label="Snake board"
+        role="grid"
+      ></section>
+
+      <section class="actions">
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="restartBtn" type="button">Restart</button>
+      </section>
+
+      <section class="controls" aria-label="On-screen controls">
+        <div class="control-row">
+          <button class="control-btn" data-dir="up" type="button">Up</button>
+        </div>
+        <div class="control-row">
+          <button class="control-btn" data-dir="left" type="button">Left</button>
+          <button class="control-btn" data-dir="down" type="button">Down</button>
+          <button class="control-btn" data-dir="right" type="button">Right</button>
+        </div>
+      </section>
+
+      <p class="hint">Use arrow keys or WASD. Space toggles pause.</p>
+    </main>
+
+    <script src="./snakeLogic.js"></script>
+    <script src="./snake.js"></script>
+  </body>
+</html>
