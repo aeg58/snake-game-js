@@ -1,5 +1,7 @@
 # Snake — unit-tested game logic
 
+Started as a university course assignment, then restructured around a testable core and documented as a standalone project.
+
 A browser Snake game in plain JavaScript. No framework, no build step, no dependencies.
 
 The reason this repository exists is the **separation between game rules and rendering**, and the test suite that separation makes possible.
